@@ -150,7 +150,7 @@ fn get_sa_list(sa_list: &[c_char; 450]) -> Value {
         .collect()
 }
 
-fn format_rfc3339(timestamp: i64) -> anyhow::Result<String> {
+pub(crate) fn format_rfc3339(timestamp: i64) -> anyhow::Result<String> {
     // A Timestamp displays as RFC 3339 in UTC, e.g. 2018-05-21T10:45:10Z.
     Ok(Timestamp::from_second(timestamp)
         .with_context(|| format!("invalid or out-of-range unix timestamp: {timestamp}"))?

@@ -2,6 +2,8 @@
 //
 // SPDX-License-Identifier: Apache-2.0
 
+#[cfg(feature = "ring")]
+use crate::intel_dcap::crypto;
 use anyhow::{Context, Result, anyhow, bail};
 use core::fmt;
 use scroll::Pread;
@@ -460,6 +462,11 @@ pub(crate) enum Quote<'a> {
         header: QuoteHeader,
         body: SgxReportBody,
         cert_data: QuoteCertificationData<'a>,
+        /// Length of the header+body prefix that the quote's own AK
+        /// signature covers, i.e. the offset at which `cert_data` starts.
+        /// Set once at parse time, from the same offset used to locate
+        /// `cert_data` in the raw bytes — see [`signed_data`](Quote::signed_data).
+        signed_len: usize,
     },
 
     /// SGX Quote v4 (tee_type = 0x00000000): an SGX enclave report body with
@@ -469,6 +476,7 @@ pub(crate) enum Quote<'a> {
         header: QuoteHeader,
         body: SgxReportBody,
         cert_data: QuoteCertificationData<'a>,
+        signed_len: usize,
     },
 
     /// TD Quote v4 (tee_type = 0x00000081)
@@ -478,6 +486,7 @@ pub(crate) enum Quote<'a> {
         header: QuoteHeader,
         body: TdxReportBody,
         cert_data: QuoteCertificationData<'a>,
+        signed_len: usize,
     },
 
     /// TD Quote v5 (tee_type = 0x00000081)
@@ -488,6 +497,7 @@ pub(crate) enum Quote<'a> {
         r#type: QuoteV5Type,
         body: QuoteV5Body,
         cert_data: QuoteCertificationData<'a>,
+        signed_len: usize,
     },
 }
 
@@ -513,6 +523,102 @@ impl<'a> Quote<'a> {
             Quote::V4 { header, .. } => header.tee_type,
             Quote::V5 { header, .. } => header.tee_type,
         }
+    }
+
+    pub(crate) fn tcb_svn(&self) -> &[u8; 16] {
+        match self {
+            Quote::V4 { body, .. } => &body.tcb_svn,
+            Quote::V5 { body, .. } => match body {
+                QuoteV5Body::Tdx10(body) => &body.tcb_svn,
+                QuoteV5Body::Tdx15(body) => &body.tcb_svn,
+                QuoteV5Body::Tdx15Ex(body) => &body.v15.tcb_svn,
+            },
+            Quote::V3 { body, .. } | Quote::SgxV4 { body, .. } => &body.cpu_svn,
+        }
+    }
+
+    /// The second TEE TCB SVN array, present only on TD Report v1.5 and
+    /// v1.5 EX (quote v5, TDX15 and TDX15EX bodies).
+    pub(crate) fn tee_tcb_svn2(&self) -> Option<&[u8; 16]> {
+        match self {
+            Quote::V5 {
+                body: QuoteV5Body::Tdx15(body),
+                ..
+            } => Some(&body.tee_tcb_svn2),
+            Quote::V5 {
+                body: QuoteV5Body::Tdx15Ex(body),
+                ..
+            } => Some(&body.v15.tee_tcb_svn2),
+            _ => None,
+        }
+    }
+
+    /// The SEAM module signer measurement (`mrsignerSeam`), present only on TDX report bodies.
+    pub(crate) fn mrsigner_seam(&self) -> Option<&[u8; 48]> {
+        match self {
+            Quote::V3 { .. } | Quote::SgxV4 { .. } => None,
+            Quote::V4 { body, .. } => Some(&body.mrsigner_seam),
+            Quote::V5 { body, .. } => match body {
+                QuoteV5Body::Tdx10(body) => Some(&body.mrsigner_seam),
+                QuoteV5Body::Tdx15(body) => Some(&body.mrsigner_seam),
+                QuoteV5Body::Tdx15Ex(body) => Some(&body.v15.mrsigner_seam),
+            },
+        }
+    }
+
+    /// The SEAM module attributes (`seamAttributes`), present only on TDX report bodies.
+    pub(crate) fn seam_attributes(&self) -> Option<&[u8; 8]> {
+        match self {
+            Quote::V3 { .. } | Quote::SgxV4 { .. } => None,
+            Quote::V4 { body, .. } => Some(&body.seam_attributes),
+            Quote::V5 { body, .. } => match body {
+                QuoteV5Body::Tdx10(body) => Some(&body.seam_attributes),
+                QuoteV5Body::Tdx15(body) => Some(&body.seam_attributes),
+                QuoteV5Body::Tdx15Ex(body) => Some(&body.v15.seam_attributes),
+            },
+        }
+    }
+
+    pub(crate) fn signed_data<'b>(&self, quote_bin: &'b [u8]) -> Result<&'b [u8]> {
+        let signed_len = match self {
+            Quote::V3 { signed_len, .. } => *signed_len,
+            Quote::SgxV4 { signed_len, .. } => *signed_len,
+            Quote::V4 { signed_len, .. } => *signed_len,
+            Quote::V5 { signed_len, .. } => *signed_len,
+        };
+        quote_bin
+            .get(..signed_len)
+            .context("quote too short for signed data")
+    }
+
+    /// Verifies the quote's own AK (attestation key) ECDSA-P256 signature
+    /// over its signed bytes, against the public key embedded in the quote
+    /// itself (not a certificate).
+    #[cfg(feature = "ring")]
+    pub(crate) fn verify_ak_signature(&self, quote_bin: &[u8]) -> Result<bool> {
+        let sig = &self.cert_data().quote_signature;
+        crypto::ecdsa_p256_verify(
+            self.signed_data(quote_bin)?,
+            &sig.sig_r,
+            &sig.sig_s,
+            &sig.pkey_x_coord,
+            &sig.pkey_y_coord,
+        )
+    }
+
+    /// `true` if the QE report's `report_data` commits to this quote's AK
+    /// public key and QE authentication data:
+    /// `report_data == sha256(pkey_x || pkey_y || qe_authentication) || 32×0x00`.
+    #[cfg(feature = "ring")]
+    pub(crate) fn verify_qe_report_data_binding(&self, report_data: &[u8; 64]) -> bool {
+        let qe = self.cert_data();
+        let mut expected = [0u8; 64];
+        expected[..32].copy_from_slice(&crypto::sha256(&[
+            &qe.quote_signature.pkey_x_coord,
+            &qe.quote_signature.pkey_y_coord,
+            qe.qe_certification_data.qe_authentication,
+        ]));
+        &expected == report_data
     }
 }
 
@@ -642,45 +748,39 @@ pub(crate) fn parse_quote(quote_bin: &[u8]) -> Result<Quote<'_>> {
             let body = quote_bin
                 .pread::<SgxReportBody>(size_of::<QuoteHeader>())
                 .context("parse SGX quote body failed")?;
-            let cert_data = parse_cert_data_at(
-                quote_bin,
-                size_of::<QuoteHeader>() + size_of::<SgxReportBody>(),
-                true,
-            )?;
+            let signed_len = size_of::<QuoteHeader>() + size_of::<SgxReportBody>();
+            let cert_data = parse_cert_data_at(quote_bin, signed_len, true)?;
             Ok(Quote::V3 {
                 header,
                 body,
                 cert_data,
+                signed_len,
             })
         }
         (4, TEE_TYPE_SGX) => {
             let body = quote_bin
                 .pread::<SgxReportBody>(size_of::<QuoteHeader>())
                 .context("parse SGX quote v4 body failed")?;
-            let cert_data = parse_cert_data_at(
-                quote_bin,
-                size_of::<QuoteHeader>() + size_of::<SgxReportBody>(),
-                false,
-            )?;
+            let signed_len = size_of::<QuoteHeader>() + size_of::<SgxReportBody>();
+            let cert_data = parse_cert_data_at(quote_bin, signed_len, false)?;
             Ok(Quote::SgxV4 {
                 header,
                 body,
                 cert_data,
+                signed_len,
             })
         }
         (4, TEE_TYPE_TDX) => {
             let body = quote_bin
                 .pread::<TdxReportBody>(size_of::<QuoteHeader>())
                 .context("parse TDX quote v4 body failed")?;
-            let cert_data = parse_cert_data_at(
-                quote_bin,
-                size_of::<QuoteHeader>() + size_of::<TdxReportBody>(),
-                false,
-            )?;
+            let signed_len = size_of::<QuoteHeader>() + size_of::<TdxReportBody>();
+            let cert_data = parse_cert_data_at(quote_bin, signed_len, false)?;
             Ok(Quote::V4 {
                 header,
                 body,
                 cert_data,
+                signed_len,
             })
         }
         (5, TEE_TYPE_TDX) => {
@@ -727,12 +827,14 @@ pub(crate) fn parse_quote(quote_bin: &[u8]) -> Result<Quote<'_>> {
                      the {body_size}-byte body expected for type {type:?}"
                 );
             }
-            let cert_data = parse_cert_data_at(quote_bin, offset + body_size, false)?;
+            let signed_len = offset + body_size;
+            let cert_data = parse_cert_data_at(quote_bin, signed_len, false)?;
             Ok(Quote::V5 {
                 header,
                 r#type,
                 body,
                 cert_data,
+                signed_len,
             })
         }
         (v, t) => bail!("unsupported quote version {v} / tee_type {t:#010x}"),

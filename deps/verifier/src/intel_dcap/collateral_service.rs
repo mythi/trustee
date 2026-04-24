@@ -110,7 +110,7 @@ pub struct TdxModuleIdentity<'a> {
     pub tcb_levels: Vec<TcbLevel<'a>>,
 }
 
-#[derive(Debug, Serialize, Deserialize, Display)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, Display)]
 pub enum TcbStatus {
     UpToDate,
     SWHardeningNeeded,
@@ -119,6 +119,15 @@ pub enum TcbStatus {
     OutOfDate,
     OutOfDateConfigurationNeeded,
     Revoked,
+    /// Not a status ever present in TCB Info/QE Identity/TDX Module Identity JSON;
+    /// only ever produced by the TD relaunch check as a converged `tcb_status`.
+    #[serde(skip)]
+    #[strum(serialize = "TDRelaunchAdvised")]
+    TdRelaunchAdvised,
+    /// See [`TcbStatus::TdRelaunchAdvised`].
+    #[serde(skip)]
+    #[strum(serialize = "TDRelaunchAdvisedConfigurationNeeded")]
+    TdRelaunchAdvisedConfigurationNeeded,
 }
 
 #[derive(Serialize, Deserialize)]
