@@ -7,12 +7,9 @@ use crate::tdx::claims::generate_parsed_claim;
 
 use super::*;
 use crate::intel_dcap::{
-    QcnlConfig,
-    collateral::build_quote_collateral,
-    collateral_service::CollateralService,
-    ecdsa_quote_verification, extend_using_custom_claims,
-    pck::parse_platform_info,
-    quote::{Quote, parse_quote},
+    QcnlConfig, collateral::build_quote_collateral, collateral_service::CollateralService,
+    ecdsa_quote_verification, extend_using_custom_claims, pck::parse_platform_info,
+    quote::parse_quote,
 };
 use async_trait::async_trait;
 use base64::Engine;
@@ -83,8 +80,8 @@ async fn verify_evidence(
 
     // Parse quote early so PlatformInfo is available for collateral fetch.
     let quote = parse_quote(&quote_bin)?;
-    if matches!(quote, Quote::V3 { .. }) {
-        bail!("expected TDX quote (v4/v5), got SGX quote (v3)");
+    if quote.is_sgx() {
+        bail!("expected TDX quote (v4/v5), got SGX quote");
     }
 
     debug!("{quote}");

@@ -24,7 +24,9 @@ macro_rules! body_field {
     ($r: ident) => {
         pub(crate) fn $r(&self) -> &[u8] {
             match self {
-                Quote::V3 { .. } => unreachable!("TDX field not available on SGX v3 quote"),
+                Quote::V3 { .. } | Quote::SgxV4 { .. } => {
+                    unreachable!("TDX field not available on SGX quote")
+                }
                 Quote::V4 { body, .. } => &body.$r,
                 Quote::V5 { body, .. } => match body {
                     QuoteV5Body::Tdx10(body) => &body.$r,
@@ -68,7 +70,9 @@ pub fn generate_parsed_claim(
     let mut quote_header = Map::new();
 
     match &quote {
-        Quote::V3 { .. } => bail!("expected TDX quote (v4/v5), got SGX quote (v3)"),
+        Quote::V3 { .. } | Quote::SgxV4 { .. } => {
+            bail!("expected TDX quote (v4/v5), got SGX quote")
+        }
         Quote::V4 { header, body, .. } => {
             parse_claim!(quote_header, "version", b"\x04\x00");
             parse_claim!(quote_header, "att_key_type", header.att_key_type);

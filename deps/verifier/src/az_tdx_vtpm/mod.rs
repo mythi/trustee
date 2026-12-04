@@ -70,8 +70,8 @@ impl Verifier for AzTdxVtpm {
         verify_tpm_pcrs(&tpm_quote)?;
 
         let td_quote = parse_quote(evidence.td_quote())?;
-        if matches!(td_quote, TdQuote::V3 { .. }) {
-            bail!("expected TDX quote (v4/v5), got SGX quote (v3)");
+        if td_quote.is_sgx() {
+            bail!("expected TDX quote (v4/v5), got SGX quote");
         }
 
         let platform_info =

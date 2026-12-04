@@ -389,6 +389,15 @@ pub(crate) enum Quote<'a> {
         cert_data: QuoteCertificationData<'a>,
     },
 
+    /// SGX Quote v4 (tee_type = 0x00000000): an SGX enclave report body with
+    /// the v4 authentication data layout (QE certification data nested in
+    /// certification data type 6, as in TDX quotes).
+    SgxV4 {
+        header: QuoteHeader,
+        body: SgxReportBody,
+        cert_data: QuoteCertificationData<'a>,
+    },
+
     /// TD Quote v4 (tee_type = 0x00000081)
     ///
     /// Refer to: https://github.com/intel/confidential-computing.tee.dcap/blob/main/QuoteGeneration/quote_wrapper/common/inc/sgx_quote_4.h#L141
@@ -411,9 +420,15 @@ pub(crate) enum Quote<'a> {
 }
 
 impl<'a> Quote<'a> {
+    /// `true` for SGX quotes (v3 and v4), `false` for TDX quotes.
+    pub(crate) fn is_sgx(&self) -> bool {
+        matches!(self, Quote::V3 { .. } | Quote::SgxV4 { .. })
+    }
+
     pub(crate) fn cert_data(&self) -> &QuoteCertificationData<'a> {
         match self {
             Quote::V3 { cert_data, .. } => cert_data,
+            Quote::SgxV4 { cert_data, .. } => cert_data,
             Quote::V4 { cert_data, .. } => cert_data,
             Quote::V5 { cert_data, .. } => cert_data,
         }
@@ -422,6 +437,7 @@ impl<'a> Quote<'a> {
     pub(crate) fn tee_type(&self) -> [u8; 4] {
         match self {
             Quote::V3 { header, .. } => header.tee_type,
+            Quote::SgxV4 { header, .. } => header.tee_type,
             Quote::V4 { header, .. } => header.tee_type,
             Quote::V5 { header, .. } => header.tee_type,
         }
@@ -432,6 +448,7 @@ impl fmt::Display for Quote<'_> {
     fn fmt(&self, f: &mut fmt::Formatter) -> fmt::Result {
         match self {
             Quote::V3 { header, body, .. } => write!(f, "SGX Quote (V3):\n{header}\n{body}\n"),
+            Quote::SgxV4 { header, body, .. } => write!(f, "SGX Quote (V4):\n{header}\n{body}\n"),
             Quote::V4 { header, body, .. } => write!(f, "TDX Quote (V4):\n{header}\n{body}\n"),
             Quote::V5 {
                 header,
@@ -531,10 +548,11 @@ fn parse_cert_data_at(
     parse_certification_data(sig_data, is_sgx_v3)
 }
 
-/// Parse an Intel DCAP ECDSA quote (SGX v3, TDX v4, or TDX v5).
+/// Parse an Intel DCAP ECDSA quote (SGX v3 or v4, TDX v4, or TDX v5).
 ///
 /// Dispatches on (version, tee_type):
 /// - (3, 0x00000000) → [`Quote::V3`] (SGX)
+/// - (4, 0x00000000) → [`Quote::SgxV4`] (SGX)
 /// - (4, 0x00000081) → [`Quote::V4`] (TDX 1.0)
 /// - (5, 0x00000081) → [`Quote::V5`] (TDX 1.0 or 1.5)
 pub(crate) fn parse_quote(quote_bin: &[u8]) -> Result<Quote<'_>> {
@@ -563,6 +581,21 @@ pub(crate) fn parse_quote(quote_bin: &[u8]) -> Result<Quote<'_>> {
                 true,
             )?;
             Ok(Quote::V3 {
+                header,
+                body,
+                cert_data,
+            })
+        }
+        (4, TEE_TYPE_SGX) => {
+            let body = quote_bin
+                .pread::<SgxReportBody>(size_of::<QuoteHeader>())
+                .context("parse SGX quote v4 body failed")?;
+            let cert_data = parse_cert_data_at(
+                quote_bin,
+                size_of::<QuoteHeader>() + size_of::<SgxReportBody>(),
+                false,
+            )?;
+            Ok(Quote::SgxV4 {
                 header,
                 body,
                 cert_data,
@@ -643,10 +676,51 @@ mod tests {
         let quote = parse_quote(&quote_bin).expect("parse quote");
         let version = match &quote {
             Quote::V3 { header, .. } => u16::from_le_bytes(header.version),
+            Quote::SgxV4 { header, .. } => u16::from_le_bytes(header.version),
             Quote::V4 { header, .. } => u16::from_le_bytes(header.version),
             Quote::V5 { header, .. } => u16::from_le_bytes(header.version),
         };
         assert_eq!(version, expected_version);
+    }
+
+    /// SGX quote v4: a v4 header with the SGX TEE type, an SGX report body,
+    /// and the v4 authentication data layout. Built from the SGX v3 quote's
+    /// body and the TDX v4 quote's authentication data.
+    #[test]
+    fn test_parse_sgx_quote_v4() {
+        let sgx_v3 = fs::read("./test_data/occlum_quote.dat").unwrap();
+        let tdx_v4 = fs::read("./test_data/tdx_quote_4.dat").unwrap();
+        let header_size = size_of::<QuoteHeader>();
+        let sgx_body = &sgx_v3[header_size..header_size + size_of::<SgxReportBody>()];
+        let tdx_auth_data = &tdx_v4[header_size + size_of::<TdxReportBody>()..];
+
+        let mut quote_bin = tdx_v4[..header_size].to_vec();
+        quote_bin[4..8].copy_from_slice(&TEE_TYPE_SGX.to_le_bytes());
+        quote_bin.extend_from_slice(sgx_body);
+        quote_bin.extend_from_slice(tdx_auth_data);
+
+        let quote = parse_quote(&quote_bin).expect("parse SGX quote v4");
+        let Quote::SgxV4 { header, body, .. } = &quote else {
+            panic!("expected an SGX v4 quote");
+        };
+        assert!(quote.is_sgx());
+        assert_eq!(u16::from_le_bytes(header.version), 4);
+        assert_eq!(quote.tee_type(), TEE_TYPE_SGX.to_le_bytes());
+        assert_eq!(
+            body.mr_enclave,
+            parse_quote(&sgx_v3)
+                .map(|q| match q {
+                    Quote::V3 { body, .. } => body.mr_enclave,
+                    _ => unreachable!(),
+                })
+                .unwrap()
+        );
+        let tdx = parse_quote(&tdx_v4).unwrap();
+        assert_eq!(
+            quote.cert_data().qe_certification_data.certificates,
+            tdx.cert_data().qe_certification_data.certificates
+        );
+        assert!(!tdx.is_sgx());
     }
 
     /// A truncated quote must be rejected with an error, never a panic.
