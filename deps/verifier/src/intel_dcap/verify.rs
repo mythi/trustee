@@ -1041,6 +1041,9 @@ fn verify_pck_crl<'p>(
 }
 
 #[cfg(test)]
+mod qvl_vectors;
+
+#[cfg(test)]
 mod tests {
     use super::*;
 

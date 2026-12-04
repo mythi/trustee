@@ -1,0 +1,3682 @@
+[
+  {
+    "name": "tdx_v4_platform_UpToDate",
+    "description": "first matching TCB level is UpToDate",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "INTEL-SA-00100",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": "INTEL-SA-00100"
+      }
+    }
+  },
+  {
+    "name": "tdx_v4_platform_SWHardeningNeeded",
+    "description": "first matching TCB level is SWHardeningNeeded",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_SW_HARDENING_NEEDED",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "INTEL-SA-00100",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_SW_HARDENING_NEEDED",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": "INTEL-SA-00100"
+      }
+    }
+  },
+  {
+    "name": "tdx_v4_platform_ConfigurationNeeded",
+    "description": "first matching TCB level is ConfigurationNeeded",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_CONFIG_NEEDED",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "INTEL-SA-00100",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_CONFIG_NEEDED",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": "INTEL-SA-00100"
+      }
+    }
+  },
+  {
+    "name": "tdx_v4_platform_ConfigurationAndSWHardeningNeeded",
+    "description": "first matching TCB level is ConfigurationAndSWHardeningNeeded",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_CONFIG_AND_SW_HARDENING_NEEDED",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "INTEL-SA-00100",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_CONFIG_AND_SW_HARDENING_NEEDED",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": "INTEL-SA-00100"
+      }
+    }
+  },
+  {
+    "name": "tdx_v4_platform_OutOfDate",
+    "description": "first matching TCB level is OutOfDate",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OUT_OF_DATE",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "INTEL-SA-00100",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OUT_OF_DATE",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": "INTEL-SA-00100"
+      }
+    }
+  },
+  {
+    "name": "tdx_v4_platform_OutOfDateConfigurationNeeded",
+    "description": "first matching TCB level is OutOfDateConfigurationNeeded",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OUT_OF_DATE_CONFIG_NEEDED",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "INTEL-SA-00100",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OUT_OF_DATE_CONFIG_NEEDED",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": "INTEL-SA-00100"
+      }
+    }
+  },
+  {
+    "name": "tdx_v4_platform_Revoked",
+    "description": "first matching TCB level is Revoked",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_TCB_REVOKED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_platform_UpToDate",
+    "description": "first matching TCB level is UpToDate",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "INTEL-SA-00100",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": "INTEL-SA-00100"
+      }
+    }
+  },
+  {
+    "name": "sgx_v3_platform_SWHardeningNeeded",
+    "description": "first matching TCB level is SWHardeningNeeded",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_SW_HARDENING_NEEDED",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "INTEL-SA-00100",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_SW_HARDENING_NEEDED",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": "INTEL-SA-00100"
+      }
+    }
+  },
+  {
+    "name": "sgx_v3_platform_ConfigurationNeeded",
+    "description": "first matching TCB level is ConfigurationNeeded",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_CONFIG_NEEDED",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "INTEL-SA-00100",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_CONFIG_NEEDED",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": "INTEL-SA-00100"
+      }
+    }
+  },
+  {
+    "name": "sgx_v3_platform_ConfigurationAndSWHardeningNeeded",
+    "description": "first matching TCB level is ConfigurationAndSWHardeningNeeded",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_CONFIG_AND_SW_HARDENING_NEEDED",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "INTEL-SA-00100",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_CONFIG_AND_SW_HARDENING_NEEDED",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": "INTEL-SA-00100"
+      }
+    }
+  },
+  {
+    "name": "sgx_v3_platform_OutOfDate",
+    "description": "first matching TCB level is OutOfDate",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OUT_OF_DATE",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "INTEL-SA-00100",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OUT_OF_DATE",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": "INTEL-SA-00100"
+      }
+    }
+  },
+  {
+    "name": "sgx_v3_platform_OutOfDateConfigurationNeeded",
+    "description": "first matching TCB level is OutOfDateConfigurationNeeded",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OUT_OF_DATE_CONFIG_NEEDED",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "INTEL-SA-00100",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OUT_OF_DATE_CONFIG_NEEDED",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": "INTEL-SA-00100"
+      }
+    }
+  },
+  {
+    "name": "sgx_v3_platform_Revoked",
+    "description": "first matching TCB level is Revoked",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_TCB_REVOKED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_level_sgx_component_lower",
+    "description": "one SGX TCB component below the latest level: second level",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OUT_OF_DATE",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1717200000,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505040505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "INTEL-SA-00001",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1717200000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OUT_OF_DATE",
+        "tcb_date_current": 1717200000,
+        "sa_list_current": "INTEL-SA-00001"
+      }
+    }
+  },
+  {
+    "name": "tdx_v4_level_pcesvn_lower",
+    "description": "PCESVN below the latest level: second level",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OUT_OF_DATE",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1717200000,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 10,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "INTEL-SA-00001",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1717200000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OUT_OF_DATE",
+        "tcb_date_current": 1717200000,
+        "sa_list_current": "INTEL-SA-00001"
+      }
+    }
+  },
+  {
+    "name": "tdx_v4_level_tdx_component_lower",
+    "description": "one TDX TCB component below the latest level: second level",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OUT_OF_DATE",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1717200000,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "INTEL-SA-00001",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1717200000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OUT_OF_DATE",
+        "tcb_date_current": 1717200000,
+        "sa_list_current": "INTEL-SA-00001"
+      }
+    }
+  },
+  {
+    "name": "tdx_v4_level_none",
+    "description": "platform below every TCB level",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_TCB_NOT_SUPPORTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_level_component_higher",
+    "description": "platform above the latest level",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "09090909090909090909090909090909",
+        "tcb_pce_isvsvn": 20,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "sgx_v3_level_sgx_component_lower",
+    "description": "one SGX TCB component below the latest level: second level",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OUT_OF_DATE",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1717200000,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "04050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "INTEL-SA-00001",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1717200000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OUT_OF_DATE",
+        "tcb_date_current": 1717200000,
+        "sa_list_current": "INTEL-SA-00001"
+      }
+    }
+  },
+  {
+    "name": "sgx_v3_level_pcesvn_lower",
+    "description": "PCESVN below the latest level: second level",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OUT_OF_DATE",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1717200000,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 10,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "INTEL-SA-00001",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1717200000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OUT_OF_DATE",
+        "tcb_date_current": 1717200000,
+        "sa_list_current": "INTEL-SA-00001"
+      }
+    }
+  },
+  {
+    "name": "sgx_v3_level_none",
+    "description": "platform below every TCB level",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_TCB_NOT_SUPPORTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_qe_out_of_date",
+    "description": "QE ISV SVN matches an OutOfDate QE Identity level",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OUT_OF_DATE",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1714521600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "INTEL-SA-00010",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OUT_OF_DATE",
+        "qe_iden_tcb_level_date_tag": 1714521600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OUT_OF_DATE",
+        "tcb_date_current": 1714521600,
+        "sa_list_current": "INTEL-SA-00010"
+      }
+    }
+  },
+  {
+    "name": "tdx_v4_qe_revoked",
+    "description": "QE ISV SVN matches a Revoked QE Identity level",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_TCB_REVOKED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_qe_below_all_levels",
+    "description": "QE ISV SVN below every QE Identity level",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_TCB_NOT_SUPPORTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_qe_out_of_date_platform_config_needed",
+    "description": "QE OutOfDate, platform ConfigurationNeeded",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OUT_OF_DATE_CONFIG_NEEDED",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1714521600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "INTEL-SA-00010",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OUT_OF_DATE",
+        "qe_iden_tcb_level_date_tag": 1714521600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OUT_OF_DATE_CONFIG_NEEDED",
+        "tcb_date_current": 1714521600,
+        "sa_list_current": "INTEL-SA-00010"
+      }
+    }
+  },
+  {
+    "name": "tdx_v4_qe_ConfigurationNeeded",
+    "description": "QE ISV SVN matches a ConfigurationNeeded QE Identity level",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QEIDENTITY_UNSUPPORTED_FORMAT",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_qe_OutOfDateConfigurationNeeded",
+    "description": "QE ISV SVN matches a OutOfDateConfigurationNeeded QE Identity level",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QEIDENTITY_UNSUPPORTED_FORMAT",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_qe_SWHardeningNeeded",
+    "description": "QE ISV SVN matches a SWHardeningNeeded QE Identity level",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QEIDENTITY_UNSUPPORTED_FORMAT",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_qe_out_of_date",
+    "description": "QE ISV SVN matches an OutOfDate QE Identity level",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OUT_OF_DATE",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1714521600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "INTEL-SA-00010",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OUT_OF_DATE",
+        "qe_iden_tcb_level_date_tag": 1714521600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OUT_OF_DATE",
+        "tcb_date_current": 1714521600,
+        "sa_list_current": "INTEL-SA-00010"
+      }
+    }
+  },
+  {
+    "name": "sgx_v3_qe_revoked",
+    "description": "QE ISV SVN matches a Revoked QE Identity level",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_TCB_REVOKED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_qe_below_all_levels",
+    "description": "QE ISV SVN below every QE Identity level",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_TCB_NOT_SUPPORTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_qe_out_of_date_platform_config_needed",
+    "description": "QE OutOfDate, platform ConfigurationNeeded",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OUT_OF_DATE_CONFIG_NEEDED",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1714521600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "INTEL-SA-00010",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OUT_OF_DATE",
+        "qe_iden_tcb_level_date_tag": 1714521600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OUT_OF_DATE_CONFIG_NEEDED",
+        "tcb_date_current": 1714521600,
+        "sa_list_current": "INTEL-SA-00010"
+      }
+    }
+  },
+  {
+    "name": "sgx_v3_qe_ConfigurationNeeded",
+    "description": "QE ISV SVN matches a ConfigurationNeeded QE Identity level",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QEIDENTITY_UNSUPPORTED_FORMAT",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_qe_OutOfDateConfigurationNeeded",
+    "description": "QE ISV SVN matches a OutOfDateConfigurationNeeded QE Identity level",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QEIDENTITY_UNSUPPORTED_FORMAT",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_qe_SWHardeningNeeded",
+    "description": "QE ISV SVN matches a SWHardeningNeeded QE Identity level",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QEIDENTITY_UNSUPPORTED_FORMAT",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_module_up_to_date",
+    "description": "TDX Module identity level UpToDate",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1743465600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1743465600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "tdx_v4_module_out_of_date",
+    "description": "TDX Module identity level OutOfDate",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OUT_OF_DATE",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1711929600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "INTEL-SA-00200",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OUT_OF_DATE",
+        "tcb_date_current": 1711929600,
+        "sa_list_current": "INTEL-SA-00200"
+      }
+    }
+  },
+  {
+    "name": "tdx_v4_module_revoked",
+    "description": "TDX Module identity level Revoked",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_TCB_REVOKED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_module_below_all_levels",
+    "description": "TDX Module ISV SVN below every module level",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_TCB_NOT_SUPPORTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_module_identity_missing",
+    "description": "TDX Module version without a matching module identity",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_TDX_MODULE_MISMATCH",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_module_out_of_date_platform_config_needed",
+    "description": "module OutOfDate, platform ConfigurationNeeded",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OUT_OF_DATE_CONFIG_NEEDED",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1711929600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "INTEL-SA-00200",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OUT_OF_DATE_CONFIG_NEEDED",
+        "tcb_date_current": 1711929600,
+        "sa_list_current": "INTEL-SA-00200"
+      }
+    }
+  },
+  {
+    "name": "tdx_v4_module_id_lowercase",
+    "description": "TDX Module identity id in lowercase",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1743465600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1743465600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "tdx_v4_module_identities_absent",
+    "description": "TDX Module version, but no tdxModuleIdentities in TCB Info",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_TDX_MODULE_MISMATCH",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_module_configuration_needed",
+    "description": "TDX Module identity level ConfigurationNeeded",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_TCB_NOT_SUPPORTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_mrsigner_seam_mismatch",
+    "description": "MRSIGNERSEAM differs from TCB Info tdxModule",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_TDX_MODULE_MISMATCH",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_seam_attributes_nonzero",
+    "description": "SEAMATTRIBUTES not all-zero",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_TDX_MODULE_MISMATCH",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v5_up_to_date",
+    "description": "TD Report 1.5, launched and current TCB up to date",
+    "tee": "TDX v5 (TD Report 1.5)",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "tdx_v5_relaunch_advised",
+    "description": "launched at an old TDX TCB, current TCB up to date",
+    "tee": "TDX v5 (TD Report 1.5)",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_TD_RELAUNCH_ADVISED",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1717200000,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "INTEL-SA-00001",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1717200000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "tdx_v5_relaunch_still_out_of_date",
+    "description": "launched and current TCB both old",
+    "tee": "TDX v5 (TD Report 1.5)",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OUT_OF_DATE",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1717200000,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "INTEL-SA-00001",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1717200000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OUT_OF_DATE",
+        "tcb_date_current": 1717200000,
+        "sa_list_current": "INTEL-SA-00001"
+      }
+    }
+  },
+  {
+    "name": "tdx_v5_relaunch_advised_config_needed",
+    "description": "relaunch advised, latest level ConfigurationNeeded",
+    "tee": "TDX v5 (TD Report 1.5)",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_TD_RELAUNCH_ADVISED_CONFIG_NEEDED",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1717200000,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "INTEL-SA-00001",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1717200000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_CONFIG_NEEDED",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "tdx_v5_relaunch_advised_via_module",
+    "description": "relaunch decided by the TDX Module identity",
+    "tee": "TDX v5 (TD Report 1.5)",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_TD_RELAUNCH_ADVISED",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1711929600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "INTEL-SA-00200",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1743465600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "tdx_v5_relaunch_qe_out_of_date",
+    "description": "launched at an old TDX TCB, current TCB up to date, QE OutOfDate",
+    "tee": "TDX v5 (TD Report 1.5)",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OUT_OF_DATE",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1714521600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "INTEL-SA-00001,INTEL-SA-00010",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OUT_OF_DATE",
+        "qe_iden_tcb_level_date_tag": 1714521600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1717200000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OUT_OF_DATE",
+        "tcb_date_current": 1714521600,
+        "sa_list_current": "INTEL-SA-00010"
+      }
+    }
+  },
+  {
+    "name": "tdx_v5_relaunch_current_not_supported",
+    "description": "current TCB below every TCB level",
+    "tee": "TDX v5 (TD Report 1.5)",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_TCB_NOT_SUPPORTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v5_relaunch_current_module_missing",
+    "description": "current TCB on a TDX Module version without an identity",
+    "tee": "TDX v5 (TD Report 1.5)",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_TCB_NOT_SUPPORTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_advisories_merged",
+    "description": "advisory IDs from all matched levels",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OUT_OF_DATE",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1711929600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505040505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "INTEL-SA-00001,INTEL-SA-00010,INTEL-SA-00200,INTEL-SA-00300",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OUT_OF_DATE",
+        "qe_iden_tcb_level_date_tag": 1714521600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1717200000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OUT_OF_DATE",
+        "tcb_date_current": 1711929600,
+        "sa_list_current": "INTEL-SA-00001,INTEL-SA-00010,INTEL-SA-00200,INTEL-SA-00300"
+      }
+    }
+  },
+  {
+    "name": "tdx_v4_eval_num_qe_lower",
+    "description": "QE Identity has the lower TCB evaluation data number",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 9,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 9,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "tdx_v4_eval_num_tcb_lower",
+    "description": "TCB Info has the lower TCB evaluation data number",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 8,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "tdx_v4_tcb_date_qe_earlier",
+    "description": "QE TCB level date earlier than the platform level",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1577836800,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1577836800,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1577836800,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "tdx_v4_tcb_type_1",
+    "description": "TCB Info with an unsupported tcbType",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_TCBINFO_UNSUPPORTED_FORMAT",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_pck_revoked",
+    "description": "PCK leaf listed in the PCK CRL",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_PCK_REVOKED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_pck_ca_revoked",
+    "description": "PCK CA listed in the Root CA CRL",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_PCK_REVOKED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_pck_revoked",
+    "description": "PCK leaf listed in the PCK CRL",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_PCK_REVOKED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_tcb_signing_revoked",
+    "description": "TCB Signing certificate listed in the Root CA CRL",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_PCK_REVOKED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_tcb_signing_revoked",
+    "description": "TCB Signing certificate listed in the Root CA CRL",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_PCK_REVOKED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_collateral_expired",
+    "description": "expiration check date after all nextUpdate/notAfter dates",
+    "tee": "TDX v4",
+    "expiration_check_date": 2742709070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 1,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "sgx_v3_collateral_expired",
+    "description": "expiration check date after all nextUpdate/notAfter dates",
+    "tee": "SGX v3",
+    "expiration_check_date": 2742709070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 1,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "tdx_v4_pck_crl_next_update_earliest",
+    "description": "PCK CRL nextUpdate before every other expiration date",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 1828165070,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "tdx_v4_quote_truncated",
+    "description": "quote one byte short",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QUOTE_FORMAT_UNSUPPORTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_quote_trailing_byte",
+    "description": "one byte after the quote",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "tdx_v4_header_version_unsupported",
+    "description": "header version 6, quote re-signed",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QUOTE_FORMAT_UNSUPPORTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_header_att_key_type_p384",
+    "description": "attestation key type ECDSA P-384, quote re-signed",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QUOTE_FORMAT_UNSUPPORTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_header_qe_vendor_id_unknown",
+    "description": "QE vendor ID not Intel's, quote re-signed",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QUOTE_FORMAT_UNSUPPORTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_auth_data_size_short",
+    "description": "authentication data size one byte short",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QUOTE_FORMAT_UNSUPPORTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_auth_data_size_long",
+    "description": "authentication data size one byte long",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QUOTE_FORMAT_UNSUPPORTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_pck_cert_data_type_1",
+    "description": "PCK certification data type 1 (PPID in clear text)",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QUOTE_CERTIFICATION_DATA_UNSUPPORTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_pck_cert_data_size_long",
+    "description": "PCK certification data size beyond the quote",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QUOTE_FORMAT_UNSUPPORTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_quote_signature_invalid",
+    "description": "quote signature modified",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_RESULT_INVALID_SIGNATURE",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_attestation_key_not_on_curve",
+    "description": "attestation key not a P-256 point",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_ERROR_UNEXPECTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_qe_report_signature_invalid",
+    "description": "QE Report signature modified",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QE_REPORT_INVALID_SIGNATURE",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_qe_report_modified",
+    "description": "QE Report modified after signing",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QE_REPORT_INVALID_SIGNATURE",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_qe_report_data_mismatch",
+    "description": "QE Report ReportData doesn't bind the attestation key",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_ERROR_UNEXPECTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_pck_chain_rogue_root",
+    "description": "PCK chain under another root with the same names",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_PCK_CERT_CHAIN_ERROR",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_pck_chain_rogue_issuer_key",
+    "description": "PCK leaf signed by another key than the PCK CA's",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_ERROR_UNEXPECTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_pck_chain_no_root",
+    "description": "PCK chain without the root CA certificate",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_PCK_CERT_CHAIN_ERROR",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_pck_cert_expired",
+    "description": "PCK leaf certificate expired",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 1,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 1796625470,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "tdx_v4_qe_identity_mrsigner_mismatch",
+    "description": "QE Identity MRSIGNER differs from the QE Report's",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QEIDENTITY_MISMATCH",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_qe_identity_isvprodid_mismatch",
+    "description": "QE Identity ISVPRODID differs from the QE Report's",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QEIDENTITY_MISMATCH",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_qe_identity_miscselect_mismatch",
+    "description": "QE Identity MISCSELECT differs in a masked bit",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QEIDENTITY_MISMATCH",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_qe_identity_attributes_mismatch",
+    "description": "QE Identity ATTRIBUTES differ in a masked bit",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QEIDENTITY_MISMATCH",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_tcb_info_fmspc_mismatch",
+    "description": "TCB Info for another FMSPC",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_TCBINFO_MISMATCH",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_tcb_info_pce_id_mismatch",
+    "description": "TCB Info for another PCEID",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_TCBINFO_MISMATCH",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_collateral_tee_mismatch",
+    "description": "TCB Info and QE Identity for the other TEE",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_TCBINFO_MISMATCH",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_tcb_info_signature_invalid",
+    "description": "TCB Info signature modified",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_TCBINFO_CHAIN_ERROR",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_qe_identity_signature_invalid",
+    "description": "QE Identity signature modified",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QEIDENTITY_CHAIN_ERROR",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_tcb_info_rogue_signer",
+    "description": "TCB Info signed under another root with the same names",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_RESULT_INVALID_SIGNATURE",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_qe_identity_rogue_signer",
+    "description": "QE Identity signed under another root with the same names",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_RESULT_INVALID_SIGNATURE",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_pck_crl_signature_invalid",
+    "description": "PCK CRL signature modified",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_RESULT_INVALID_SIGNATURE",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_pck_crl_rogue_issuer",
+    "description": "PCK CRL issued under another root with the same names",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_RESULT_INVALID_SIGNATURE",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_root_ca_crl_issued_by_pck_ca",
+    "description": "Root CA CRL issued by the PCK CA",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_ERROR_UNEXPECTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_tcb_info_expired",
+    "description": "TCB Info nextUpdate passed",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 1,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 1748736000,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "tdx_v4_qe_identity_expired",
+    "description": "QE Identity nextUpdate passed",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 1,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 1748736000,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "tdx_v4_pck_crl_expired",
+    "description": "PCK CRL nextUpdate passed",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 1,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 1796625470,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "tdx_v4_pck_crl_not_yet_valid",
+    "description": "PCK CRL thisUpdate in the future",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 1,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796632670,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "tdx_v4_pck_cert_not_yet_valid",
+    "description": "PCK leaf certificate notBefore in the future",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796632670,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "tdx_v4_tcb_info_not_yet_valid",
+    "description": "TCB Info issueDate in the future",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 2208988800,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "sgx_v3_quote_truncated",
+    "description": "quote one byte short",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QUOTE_FORMAT_UNSUPPORTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_quote_trailing_byte",
+    "description": "one byte after the quote",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "sgx_v3_header_version_unsupported",
+    "description": "header version 6, quote re-signed",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QUOTE_FORMAT_UNSUPPORTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_header_att_key_type_p384",
+    "description": "attestation key type ECDSA P-384, quote re-signed",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QUOTE_FORMAT_UNSUPPORTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_header_qe_vendor_id_unknown",
+    "description": "QE vendor ID not Intel's, quote re-signed",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QUOTE_FORMAT_UNSUPPORTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_auth_data_size_short",
+    "description": "authentication data size one byte short",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QUOTE_FORMAT_UNSUPPORTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_auth_data_size_long",
+    "description": "authentication data size one byte long",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QUOTE_FORMAT_UNSUPPORTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_pck_cert_data_type_1",
+    "description": "PCK certification data type 1 (PPID in clear text)",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QUOTE_CERTIFICATION_DATA_UNSUPPORTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_pck_cert_data_size_long",
+    "description": "PCK certification data size beyond the quote",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QUOTE_FORMAT_UNSUPPORTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_quote_signature_invalid",
+    "description": "quote signature modified",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_RESULT_INVALID_SIGNATURE",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_attestation_key_not_on_curve",
+    "description": "attestation key not a P-256 point",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_ERROR_UNEXPECTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_qe_report_signature_invalid",
+    "description": "QE Report signature modified",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QE_REPORT_INVALID_SIGNATURE",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_qe_report_modified",
+    "description": "QE Report modified after signing",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QE_REPORT_INVALID_SIGNATURE",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_qe_report_data_mismatch",
+    "description": "QE Report ReportData doesn't bind the attestation key",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_ERROR_UNEXPECTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_pck_chain_rogue_root",
+    "description": "PCK chain under another root with the same names",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_PCK_CERT_CHAIN_ERROR",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_pck_chain_rogue_issuer_key",
+    "description": "PCK leaf signed by another key than the PCK CA's",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_ERROR_UNEXPECTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_pck_chain_no_root",
+    "description": "PCK chain without the root CA certificate",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_PCK_CERT_CHAIN_ERROR",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_pck_cert_expired",
+    "description": "PCK leaf certificate expired",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 1,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 1796625470,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "sgx_v3_qe_identity_mrsigner_mismatch",
+    "description": "QE Identity MRSIGNER differs from the QE Report's",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QEIDENTITY_MISMATCH",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_qe_identity_isvprodid_mismatch",
+    "description": "QE Identity ISVPRODID differs from the QE Report's",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QEIDENTITY_MISMATCH",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_qe_identity_miscselect_mismatch",
+    "description": "QE Identity MISCSELECT differs in a masked bit",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QEIDENTITY_MISMATCH",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_qe_identity_attributes_mismatch",
+    "description": "QE Identity ATTRIBUTES differ in a masked bit",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QEIDENTITY_MISMATCH",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_tcb_info_fmspc_mismatch",
+    "description": "TCB Info for another FMSPC",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_TCBINFO_MISMATCH",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_tcb_info_pce_id_mismatch",
+    "description": "TCB Info for another PCEID",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_TCBINFO_MISMATCH",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_collateral_tee_mismatch",
+    "description": "TCB Info and QE Identity for the other TEE",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_TCBINFO_MISMATCH",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_tcb_info_signature_invalid",
+    "description": "TCB Info signature modified",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_TCBINFO_CHAIN_ERROR",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_qe_identity_signature_invalid",
+    "description": "QE Identity signature modified",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QEIDENTITY_CHAIN_ERROR",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_tcb_info_rogue_signer",
+    "description": "TCB Info signed under another root with the same names",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_RESULT_INVALID_SIGNATURE",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_qe_identity_rogue_signer",
+    "description": "QE Identity signed under another root with the same names",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_RESULT_INVALID_SIGNATURE",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_pck_crl_signature_invalid",
+    "description": "PCK CRL signature modified",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_RESULT_INVALID_SIGNATURE",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_pck_crl_rogue_issuer",
+    "description": "PCK CRL issued under another root with the same names",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_RESULT_INVALID_SIGNATURE",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_root_ca_crl_issued_by_pck_ca",
+    "description": "Root CA CRL issued by the PCK CA",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_ERROR_UNEXPECTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_tcb_info_expired",
+    "description": "TCB Info nextUpdate passed",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 1,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 1748736000,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "sgx_v3_qe_identity_expired",
+    "description": "QE Identity nextUpdate passed",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 1,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 1748736000,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "sgx_v3_pck_crl_expired",
+    "description": "PCK CRL nextUpdate passed",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 1,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 1796625470,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "sgx_v3_pck_crl_not_yet_valid",
+    "description": "PCK CRL thisUpdate in the future",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 1,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796632670,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "sgx_v3_pck_cert_not_yet_valid",
+    "description": "PCK leaf certificate notBefore in the future",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796632670,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "sgx_v3_tcb_info_not_yet_valid",
+    "description": "TCB Info issueDate in the future",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 2208988800,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "tdx_v4_header_tee_type_unknown",
+    "description": "header TEE type neither SGX nor TDX, quote re-signed",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QUOTE_FORMAT_UNSUPPORTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_outer_cert_data_type_5",
+    "description": "certification data type 5 instead of 6 (QE Report)",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QUOTE_FORMAT_UNSUPPORTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v5_body_size_mismatch",
+    "description": "v5 body size 584 for a TD Report 1.5 body, quote re-signed",
+    "tee": "TDX v5 (TD Report 1.5)",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QUOTE_FORMAT_UNSUPPORTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v5_body_type_tdx10",
+    "description": "v5 body type TD Report 1.0 with a 1.5 body, quote re-signed",
+    "tee": "TDX v5 (TD Report 1.5)",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QUOTE_FORMAT_UNSUPPORTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v5_body_type_unknown",
+    "description": "v5 body type 9, quote re-signed",
+    "tee": "TDX v5 (TD Report 1.5)",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_QUOTE_FORMAT_UNSUPPORTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_pck_platform_ca_up_to_date",
+    "description": "PCK certificate issued by the PCK Platform CA",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 1,
+        "platform_instance_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "dynamic_platform": 1,
+        "cached_keys": 2,
+        "smt_enabled": 1,
+        "sa_list": "",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "tdx_v4_pck_platform_ca_flags_all_set",
+    "description": "Platform CA PCK certificate, every configuration flag set",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 1,
+        "platform_instance_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "dynamic_platform": 1,
+        "cached_keys": 1,
+        "smt_enabled": 1,
+        "sa_list": "",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "tdx_v4_pck_platform_ca_no_configuration",
+    "description": "Platform CA PCK certificate without the configuration sequence",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_PCK_CERT_CHAIN_ERROR",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_pck_platform_ca_sgx_type_2",
+    "description": "Platform CA PCK certificate, SGX type Scalable with Integrity",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 2,
+        "platform_instance_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "dynamic_platform": 1,
+        "cached_keys": 2,
+        "smt_enabled": 1,
+        "sa_list": "",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "tdx_v4_pck_platform_ca_ber_boolean",
+    "description": "Platform CA PCK certificate, configuration flags BER-encoded (TRUE as 0x01)",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 1,
+        "platform_instance_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "dynamic_platform": 1,
+        "cached_keys": 2,
+        "smt_enabled": 1,
+        "sa_list": "",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "tdx_v4_pck_platform_ca_unexpected_extension",
+    "description": "Platform CA PCK certificate with an unknown SGX extension field",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_PCK_CERT_CHAIN_ERROR",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_pck_platform_ca_pck_revoked",
+    "description": "Platform CA PCK certificate listed in the PCK CRL",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_PCK_REVOKED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_pck_platform_ca_ca_revoked",
+    "description": "PCK Platform CA listed in the Root CA CRL",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_PCK_REVOKED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_pck_platform_ca_pck_crl_signature_invalid",
+    "description": "Platform CA PCK CRL signature modified",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_RESULT_INVALID_SIGNATURE",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_pck_platform_ca_pck_crl_from_processor_ca",
+    "description": "Platform CA PCK certificate, PCK CRL from the Processor CA",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_ERROR_UNEXPECTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_pck_platform_ca_pck_crl_rogue_issuer",
+    "description": "Platform CA PCK CRL issued under another root with the same names",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_RESULT_INVALID_SIGNATURE",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_pck_platform_ca_up_to_date",
+    "description": "PCK certificate issued by the PCK Platform CA",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 1,
+        "platform_instance_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "dynamic_platform": 1,
+        "cached_keys": 2,
+        "smt_enabled": 1,
+        "sa_list": "",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "sgx_v3_pck_platform_ca_flags_all_set",
+    "description": "Platform CA PCK certificate, every configuration flag set",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 1,
+        "platform_instance_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "dynamic_platform": 1,
+        "cached_keys": 1,
+        "smt_enabled": 1,
+        "sa_list": "",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "sgx_v3_pck_platform_ca_no_configuration",
+    "description": "Platform CA PCK certificate without the configuration sequence",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_PCK_CERT_CHAIN_ERROR",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_pck_platform_ca_sgx_type_2",
+    "description": "Platform CA PCK certificate, SGX type Scalable with Integrity",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 2,
+        "platform_instance_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "dynamic_platform": 1,
+        "cached_keys": 2,
+        "smt_enabled": 1,
+        "sa_list": "",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "sgx_v3_pck_platform_ca_ber_boolean",
+    "description": "Platform CA PCK certificate, configuration flags BER-encoded (TRUE as 0x01)",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 1,
+        "platform_instance_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "dynamic_platform": 1,
+        "cached_keys": 2,
+        "smt_enabled": 1,
+        "sa_list": "",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "sgx_v3_pck_platform_ca_unexpected_extension",
+    "description": "Platform CA PCK certificate with an unknown SGX extension field",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_PCK_CERT_CHAIN_ERROR",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_pck_platform_ca_pck_revoked",
+    "description": "Platform CA PCK certificate listed in the PCK CRL",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_PCK_REVOKED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_pck_platform_ca_ca_revoked",
+    "description": "PCK Platform CA listed in the Root CA CRL",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_PCK_REVOKED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_pck_platform_ca_pck_crl_signature_invalid",
+    "description": "Platform CA PCK CRL signature modified",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_RESULT_INVALID_SIGNATURE",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_pck_platform_ca_pck_crl_from_processor_ca",
+    "description": "Platform CA PCK certificate, PCK CRL from the Processor CA",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_ERROR_UNEXPECTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v3_pck_platform_ca_pck_crl_rogue_issuer",
+    "description": "Platform CA PCK CRL issued under another root with the same names",
+    "tee": "SGX v3",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_RESULT_INVALID_SIGNATURE",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_pck_crl_from_platform_ca",
+    "description": "Processor CA PCK certificate, PCK CRL from the Platform CA",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_ERROR_UNEXPECTED",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "tdx_v4_pck_unexpected_extension",
+    "description": "Processor CA PCK certificate with an unknown SGX extension field",
+    "tee": "TDX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_PCK_CERT_CHAIN_ERROR",
+      "verification_result": "SGX_QL_QV_RESULT_UNSPECIFIED",
+      "collateral_expiration_status": 1
+    }
+  },
+  {
+    "name": "sgx_v4_up_to_date",
+    "description": "SGX quote v4, up to date",
+    "tee": "SGX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OK",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1746057600,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050505050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1748736000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OK",
+        "tcb_date_current": 1746057600,
+        "sa_list_current": ""
+      }
+    }
+  },
+  {
+    "name": "sgx_v4_out_of_date",
+    "description": "SGX quote v4, second TCB level",
+    "tee": "SGX v4",
+    "expiration_check_date": 1796629070,
+    "qvl": {
+      "quote3_error": "SGX_QL_SUCCESS",
+      "verification_result": "SGX_QL_QV_RESULT_OUT_OF_DATE",
+      "collateral_expiration_status": 0,
+      "supplemental": {
+        "version": "3.6",
+        "earliest_issue_date": 1735689600,
+        "latest_issue_date": 1796629070,
+        "earliest_expiration_date": 2366841600,
+        "tcb_level_date_tag": 1717200000,
+        "pck_crl_num": 1000,
+        "root_ca_crl_num": 1000,
+        "tcb_eval_ref_num": 17,
+        "root_key_id": "7bfcbf93205fd041329ef4f9a60f4221640a7cfdb128e3759cc3bf9bce1e5d4071e599f4703e769635d15e50b1930c00",
+        "pck_ppid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tcb_cpusvn": "05050504050505050505050505050505",
+        "tcb_pce_isvsvn": 11,
+        "sgx_type": 0,
+        "platform_instance_id": "00000000000000000000000000000000",
+        "dynamic_platform": 2,
+        "cached_keys": 2,
+        "smt_enabled": 2,
+        "sa_list": "INTEL-SA-00001",
+        "qe_iden_status": "SGX_QL_QV_RESULT_OK",
+        "qe_iden_tcb_level_date_tag": 1746057600,
+        "qe_iden_tcb_eval_ref_num": 17,
+        "platform_tcb_level_date_tag": 1717200000,
+        "tcb_status_current": "SGX_QL_QV_RESULT_OUT_OF_DATE",
+        "tcb_date_current": 1717200000,
+        "sa_list_current": "INTEL-SA-00001"
+      }
+    }
+  }
+]
