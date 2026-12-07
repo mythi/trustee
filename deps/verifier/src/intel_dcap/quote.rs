@@ -643,6 +643,17 @@ pub(crate) fn parse_quote(quote_bin: &[u8]) -> Result<Quote<'_>> {
                     (QuoteV5Body::Tdx15(body), size_of::<TdxReportBodyV15>())
                 }
             };
+            // The declared body size must be the size of the body for its
+            // type: otherwise the quote is corrupted, or its body is in a
+            // format this parser doesn't understand, and the certification
+            // data would be read from the wrong offset.
+            let declared_size = u32::from_le_bytes(size) as usize;
+            if declared_size != body_size {
+                bail!(
+                    "TDX quote v5 declared body size ({declared_size}) does not match \
+                     the {body_size}-byte body expected for type {type:?}"
+                );
+            }
             let cert_data = parse_cert_data_at(quote_bin, offset + body_size, false)?;
             Ok(Quote::V5 {
                 header,
