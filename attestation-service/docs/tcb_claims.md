@@ -94,6 +94,8 @@ The following fields always exist.
   - `tdx.quote.body.rtmr_3`: String (hex for 48 bytes). Runtime extendable measurement register 3.
   - `tdx.quote.body.tee_tcb_svn2`: String (hex for 16 bytes). Array of TEE TCB SVNs (for TD preserving).
   - `tdx.quote.body.mr_servicetd`: String (hex for 48 bytes). If there is one or more bound or pre-bound service TDs, this field is the SHA384 hash of the `TDINFO`s of those service TDs bound. Else, this field is 0.
+  - `tdx.quote.body.init_server_td_hash`: String (hex for 48 bytes). The SERVTD_HASH the TD was created with. Only quote format V5 with a TDX 1.5 EX body contains this field.
+  - `tdx.quote.body.curr_server_td_hash`: String (hex for 48 bytes). The TD's current SERVTD_HASH. Only quote format V5 with a TDX 1.5 EX body contains this field.
 - `tdx.quote.type`: **Optional**. String (hex for 2 bytes). Indicating quote v5 type. `0200` means TDX 1.0 quote, `0300` means TDX 1.5 quote and `0400` means TDX 1.5 EX quote. Only quote format V5 contains this field.
 - `tdx.td_attributes`: Object. Translated flags for `tdx.quote.body.td_attributes`.
   - `tdx.td_attributes.debug`: Boolean. Indicates whether the TD runs in TD debug mode (set to 1) or not (set to 0). In TD debug mode, the CPU state and private memory are accessible by the host VMM.

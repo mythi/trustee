@@ -172,6 +172,8 @@ pub fn generate_parsed_claim(
                 }
                 QuoteV5Body::Tdx15Ex(body) => {
                     tdx15_body_claims(&mut quote_body, &body.v15);
+                    parse_claim!(quote_body, "init_server_td_hash", body.init_server_td_hash);
+                    parse_claim!(quote_body, "curr_server_td_hash", body.curr_server_td_hash);
 
                     parse_claim!(quote_map, "header", quote_header);
                     parse_claim!(quote_map, "body", quote_body);
@@ -344,8 +346,8 @@ mod tests {
         assert_json_eq!(expected, claims);
     }
 
-    /// A TD Report 1.5 EX quote has the TD Report 1.5 quote's body claims,
-    /// and type `0400`.
+    /// A TD Report 1.5 EX quote has the TD Report 1.5 quote's body claims
+    /// plus its service TD bindings, and type `0400`.
     #[test]
     fn parse_tdx_claims_tdx15_ex() {
         let claims_of = |quote_bin: &[u8]| {
@@ -360,7 +362,13 @@ mod tests {
 
         assert_eq!(tdx15["quote"]["type"], "0300");
         assert_eq!(tdx15_ex["quote"]["type"], "0400");
-        assert_eq!(tdx15_ex["quote"]["body"], tdx15["quote"]["body"]);
+
+        // The test quote's extension bytes are their offsets in it.
+        let mut body = tdx15_ex["quote"]["body"].as_object().unwrap().clone();
+        let hash_at = |offset: u8| hex::encode((offset..offset + 48).collect::<Vec<u8>>());
+        assert_eq!(body.remove("init_server_td_hash").unwrap(), hash_at(81));
+        assert_eq!(body.remove("curr_server_td_hash").unwrap(), hash_at(181));
+        assert_eq!(Value::Object(body), tdx15["quote"]["body"]);
     }
 
     #[rstest]
