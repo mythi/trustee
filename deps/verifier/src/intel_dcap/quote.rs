@@ -413,7 +413,6 @@ pub(crate) enum Quote<'a> {
     V5 {
         header: QuoteHeader,
         r#type: QuoteV5Type,
-        size: [u8; 4],
         body: QuoteV5Body,
         cert_data: QuoteCertificationData<'a>,
     },
@@ -453,14 +452,9 @@ impl fmt::Display for Quote<'_> {
             Quote::V5 {
                 header,
                 r#type,
-                size,
                 body,
                 ..
-            } => write!(
-                f,
-                "TDX Quote (V5):\n{header}\n{type}\n{}\n{body}\n",
-                hex::encode(size)
-            ),
+            } => write!(f, "TDX Quote (V5):\n{header}\n{type}\n{body}\n"),
         }
     }
 }
@@ -658,7 +652,6 @@ pub(crate) fn parse_quote(quote_bin: &[u8]) -> Result<Quote<'_>> {
             Ok(Quote::V5 {
                 header,
                 r#type,
-                size,
                 body,
                 cert_data,
             })
