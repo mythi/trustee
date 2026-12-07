@@ -61,33 +61,33 @@ impl fmt::Display for QuoteHeader {
 
 #[repr(C)]
 #[derive(Debug, Pread)]
-struct QuoteSignature {
-    sig_r: [u8; 32],
-    sig_s: [u8; 32],
-    pkey_x_coord: [u8; 32],
-    pkey_y_coord: [u8; 32],
+pub(crate) struct QuoteSignature {
+    pub(crate) sig_r: [u8; 32],
+    pub(crate) sig_s: [u8; 32],
+    pub(crate) pkey_x_coord: [u8; 32],
+    pub(crate) pkey_y_coord: [u8; 32],
 }
 
 #[repr(C)]
 #[derive(Debug, Pread)]
-struct QeReport {
-    report: [u8; std::mem::size_of::<SgxReportBody>()],
-    sig_r: [u8; 32],
-    sig_s: [u8; 32],
+pub(crate) struct QeReport {
+    pub(crate) report: [u8; std::mem::size_of::<SgxReportBody>()],
+    pub(crate) sig_r: [u8; 32],
+    pub(crate) sig_s: [u8; 32],
 }
 
 #[repr(C)]
 #[derive(Debug)]
 pub(crate) struct QeCertificationData<'a> {
-    qe_report: QeReport,
-    qe_authentication: &'a [u8],
+    pub(crate) qe_report: QeReport,
+    pub(crate) qe_authentication: &'a [u8],
     pub(crate) certificates: &'a [u8],
 }
 
 #[repr(C)]
 #[derive(Debug)]
 pub(crate) struct QuoteCertificationData<'a> {
-    quote_signature: QuoteSignature,
+    pub(crate) quote_signature: QuoteSignature,
     pub(crate) qe_certification_data: QeCertificationData<'a>,
 }
 
