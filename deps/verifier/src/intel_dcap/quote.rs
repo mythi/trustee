@@ -332,11 +332,75 @@ impl fmt::Display for TdxReportBodyV15 {
     }
 }
 
+/// TDX report body for quote v5 (TDX 1.5 EX, tee_type = 0x00000081): the
+/// TDX 1.5 report body, followed by the TD's VMID, ID and device
+/// information, and the TCB and service TD binding it was created with.
+/// See `sgx_report2_body_v1_5_ex_t` in `sgx_quote_5.h`.
+#[repr(C)]
+#[derive(Debug, Pread)]
+pub(crate) struct TdxReportBodyV15Ex {
+    ///<   0: The TDX 1.5 report body
+    pub(crate) v15: TdxReportBodyV15,
+    ///< 648: 0x00: unpartitioned TD or L1 VMM; 0x01 - 0x03: TD VMs 1 - 3
+    pub(crate) vmid: [u8; 1],
+    ///< 649: TD instance ID: regenerated on TD relaunch, preserved on TD
+    /// preserving updates and migration
+    pub(crate) td_id: [u8; 32],
+    ///< 681: Hash of the Device Information CBOR
+    pub(crate) devinfo: [u8; 48],
+    ///< 729: The SERVTD_HASH the TD was created with
+    pub(crate) init_server_td_hash: [u8; 48],
+    ///< 777: The SERVTD_ATTR the TD was created with
+    pub(crate) init_server_td_attr: [u8; 8],
+    ///< 785: The TD's CPUSVN at creation
+    pub(crate) init_cpu_svn: [u8; 16],
+    ///< 801: The TD's TEE_TCB_SVN at creation
+    pub(crate) init_tee_tcb_svn: [u8; 16],
+    ///< 817: Model information of the platform `init_tee_tcb_svn` was
+    /// captured on
+    pub(crate) init_tee_fmspc: [u8; 12],
+    ///< 829: The current SERVTD_HASH
+    pub(crate) curr_server_td_hash: [u8; 48],
+    ///< 877: The current SERVTD_ATTR
+    pub(crate) curr_server_td_attr: [u8; 8],
+}
+
+impl fmt::Display for TdxReportBodyV15Ex {
+    fn fmt(&self, f: &mut fmt::Formatter) -> fmt::Result {
+        write!(
+            f,
+            "{}TDX Report Body (v1.5 EX):
+\tvmid:\t{}
+\ttd_id:\t{}
+\tdevinfo:\t{}
+\tinit_server_td_hash:\t{}
+\tinit_server_td_attr:\t{}
+\tinit_cpu_svn:\t{}
+\tinit_tee_tcb_svn:\t{}
+\tinit_tee_fmspc:\t{}
+\tcurr_server_td_hash:\t{}
+\tcurr_server_td_attr:\t{}\n",
+            self.v15,
+            hex::encode(self.vmid),
+            hex::encode(self.td_id),
+            hex::encode(self.devinfo),
+            hex::encode(self.init_server_td_hash),
+            hex::encode(self.init_server_td_attr),
+            hex::encode(self.init_cpu_svn),
+            hex::encode(self.init_tee_tcb_svn),
+            hex::encode(self.init_tee_fmspc),
+            hex::encode(self.curr_server_td_hash),
+            hex::encode(self.curr_server_td_attr)
+        )
+    }
+}
+
 #[repr(u16)]
 #[derive(Debug)]
 pub(crate) enum QuoteV5Type {
     TDX10 = 2,
     TDX15 = 3,
+    TDX15EX = 4,
 }
 
 impl fmt::Display for QuoteV5Type {
@@ -344,6 +408,7 @@ impl fmt::Display for QuoteV5Type {
         match self {
             QuoteV5Type::TDX10 => writeln!(f, "Quote v5 Type: TDX 1.0"),
             QuoteV5Type::TDX15 => writeln!(f, "Quote v5 Type: TDX 1.5"),
+            QuoteV5Type::TDX15EX => writeln!(f, "Quote v5 Type: TDX 1.5 EX"),
         }
     }
 }
@@ -359,6 +424,7 @@ impl QuoteV5Type {
         let r#type = match r#type {
             2 => QuoteV5Type::TDX10,
             3 => QuoteV5Type::TDX15,
+            4 => QuoteV5Type::TDX15EX,
             others => bail!("parse QuoteV5 Type failed. {others} not defined."),
         };
 
@@ -366,9 +432,13 @@ impl QuoteV5Type {
     }
 }
 
+// A quote is parsed once and kept for as long as it's used; boxing the
+// larger bodies would add a heap allocation per quote.
+#[allow(clippy::large_enum_variant)]
 pub(crate) enum QuoteV5Body {
     Tdx10(TdxReportBody),
     Tdx15(TdxReportBodyV15),
+    Tdx15Ex(TdxReportBodyV15Ex),
 }
 
 impl fmt::Display for QuoteV5Body {
@@ -376,11 +446,14 @@ impl fmt::Display for QuoteV5Body {
         match self {
             QuoteV5Body::Tdx10(body) => write!(f, "{}", body),
             QuoteV5Body::Tdx15(body) => write!(f, "{}", body),
+            QuoteV5Body::Tdx15Ex(body) => write!(f, "{}", body),
         }
     }
 }
 
 /// A parsed Intel DCAP ECDSA quote.
+// See `QuoteV5Body`.
+#[allow(clippy::large_enum_variant)]
 pub(crate) enum Quote<'a> {
     /// SGX Quote v3 (tee_type = 0x00000000)
     V3 {
@@ -636,6 +709,12 @@ pub(crate) fn parse_quote(quote_bin: &[u8]) -> Result<Quote<'_>> {
                         .context("parse TDX quote v5 TDX1.5 body failed")?;
                     (QuoteV5Body::Tdx15(body), size_of::<TdxReportBodyV15>())
                 }
+                QuoteV5Type::TDX15EX => {
+                    let body = quote_bin
+                        .pread::<TdxReportBodyV15Ex>(offset)
+                        .context("parse TDX quote v5 TDX1.5 EX body failed")?;
+                    (QuoteV5Body::Tdx15Ex(body), size_of::<TdxReportBodyV15Ex>())
+                }
             };
             // The declared body size must be the size of the body for its
             // type: otherwise the quote is corrupted, or its body is in a
@@ -658,6 +737,26 @@ pub(crate) fn parse_quote(quote_bin: &[u8]) -> Result<Quote<'_>> {
         }
         (v, t) => bail!("unsupported quote version {v} / tee_type {t:#010x}"),
     }
+}
+
+/// A TDX quote v5 with a TD Report 1.5 EX body (body type 4), built from
+/// the v5 TD Report 1.5 test quote: its body is followed by an extension
+/// whose bytes are their offsets in the extension (0, 1, ..., 236).
+#[cfg(test)]
+pub(crate) fn tdx15_ex_test_quote() -> Vec<u8> {
+    let tdx15 = std::fs::read("./test_data/tdx_quote_5.dat").expect("read tdx_quote_5.dat");
+    let body_offset = size_of::<QuoteHeader>() + size_of::<u16>() + size_of::<u32>();
+    let body_end = body_offset + size_of::<TdxReportBodyV15>();
+    let extension_len = size_of::<TdxReportBodyV15Ex>() - size_of::<TdxReportBodyV15>();
+
+    let mut quote_bin = tdx15[..body_offset].to_vec();
+    let body_size = size_of::<TdxReportBodyV15Ex>() as u32;
+    quote_bin[48..50].copy_from_slice(&4u16.to_le_bytes());
+    quote_bin[50..54].copy_from_slice(&body_size.to_le_bytes());
+    quote_bin.extend_from_slice(&tdx15[body_offset..body_end]);
+    quote_bin.extend((0..extension_len).map(|i| i as u8));
+    quote_bin.extend_from_slice(&tdx15[body_end..]);
+    quote_bin
 }
 
 #[cfg(test)]
@@ -725,6 +824,55 @@ mod tests {
             tdx.cert_data().qe_certification_data.certificates
         );
         assert!(!tdx.is_sgx());
+    }
+
+    /// A TD Report 1.5 EX body parses as the TDX 1.5 body followed by its
+    /// extension fields, and the certification data after it is found.
+    #[test]
+    fn test_parse_tdx_quote_v5_tdx15_ex() {
+        let tdx15_bin = fs::read("./test_data/tdx_quote_5.dat").unwrap();
+        let tdx15 = parse_quote(&tdx15_bin).unwrap();
+        let quote_bin = tdx15_ex_test_quote();
+        let quote = parse_quote(&quote_bin).expect("parse TDX quote v5 TDX1.5 EX");
+
+        let Quote::V5 {
+            r#type: QuoteV5Type::TDX15EX,
+            body: QuoteV5Body::Tdx15Ex(body),
+            ..
+        } = &quote
+        else {
+            panic!("expected a TDX 1.5 EX quote");
+        };
+        let Quote::V5 {
+            body: QuoteV5Body::Tdx15(v15),
+            ..
+        } = &tdx15
+        else {
+            panic!("expected a TDX 1.5 quote");
+        };
+        assert_eq!(body.v15.mr_td, v15.mr_td);
+        assert_eq!(body.v15.report_data, v15.report_data);
+        assert_eq!(body.v15.mr_servicetd, v15.mr_servicetd);
+
+        // Each extension field starts at its offset after the 1.5 body.
+        assert_eq!(body.vmid, [0]);
+        assert_eq!(body.td_id[0], 1);
+        assert_eq!(body.devinfo[0], 33);
+        assert_eq!(body.init_server_td_hash[0], 81);
+        assert_eq!(body.init_server_td_attr[0], 129);
+        assert_eq!(body.init_cpu_svn[0], 137);
+        assert_eq!(body.init_tee_tcb_svn[0], 153);
+        assert_eq!(body.init_tee_fmspc[0], 169);
+        assert_eq!(body.curr_server_td_hash[0], 181);
+        assert_eq!(
+            body.curr_server_td_attr,
+            [229, 230, 231, 232, 233, 234, 235, 236]
+        );
+
+        assert_eq!(
+            quote.cert_data().qe_certification_data.certificates,
+            tdx15.cert_data().qe_certification_data.certificates
+        );
     }
 
     /// A truncated quote must be rejected with an error, never a panic.

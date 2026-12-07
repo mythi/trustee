@@ -16,7 +16,7 @@ use crate::{
     TeeEvidenceParsedClaim,
     intel_dcap::{
         pck::PlatformInfo,
-        quote::{QuoteV5Body, QuoteV5Type},
+        quote::{QuoteV5Body, QuoteV5Type, TdxReportBodyV15},
     },
 };
 
@@ -31,6 +31,7 @@ macro_rules! body_field {
                 Quote::V5 { body, .. } => match body {
                     QuoteV5Body::Tdx10(body) => &body.$r,
                     QuoteV5Body::Tdx15(body) => &body.$r,
+                    QuoteV5Body::Tdx15Ex(body) => &body.v15.$r,
                 },
             }
         }
@@ -58,6 +59,28 @@ macro_rules! parse_claim {
             serde_json::Value::String(hex::encode($field)),
         )
     };
+}
+
+/// The claims of a TDX 1.5 report body, also the start of a TDX 1.5 EX one.
+fn tdx15_body_claims(quote_body: &mut Map<String, Value>, body: &TdxReportBodyV15) {
+    parse_claim!(quote_body, "tcb_svn", body.tcb_svn);
+    parse_claim!(quote_body, "mr_seam", body.mr_seam);
+    parse_claim!(quote_body, "mrsigner_seam", body.mrsigner_seam);
+    parse_claim!(quote_body, "seam_attributes", body.seam_attributes);
+    parse_claim!(quote_body, "td_attributes", body.td_attributes);
+    parse_claim!(quote_body, "xfam", body.xfam);
+    parse_claim!(quote_body, "mr_td", body.mr_td);
+    parse_claim!(quote_body, "mr_config_id", body.mr_config_id);
+    parse_claim!(quote_body, "mr_owner", body.mr_owner);
+    parse_claim!(quote_body, "mr_owner_config", body.mr_owner_config);
+    parse_claim!(quote_body, "rtmr_0", body.rtmr_0);
+    parse_claim!(quote_body, "rtmr_1", body.rtmr_1);
+    parse_claim!(quote_body, "rtmr_2", body.rtmr_2);
+    parse_claim!(quote_body, "rtmr_3", body.rtmr_3);
+    parse_claim!(quote_body, "report_data", body.report_data);
+
+    parse_claim!(quote_body, "tee_tcb_svn2", body.tee_tcb_svn2);
+    parse_claim!(quote_body, "mr_servicetd", body.mr_servicetd);
 }
 
 pub fn generate_parsed_claim(
@@ -117,6 +140,7 @@ pub fn generate_parsed_claim(
                 match r#type {
                     QuoteV5Type::TDX10 => 2u16.to_le_bytes(),
                     QuoteV5Type::TDX15 => 3u16.to_le_bytes(),
+                    QuoteV5Type::TDX15EX => 4u16.to_le_bytes(),
                 }
             );
             match body {
@@ -141,24 +165,13 @@ pub fn generate_parsed_claim(
                     parse_claim!(quote_map, "body", quote_body);
                 }
                 QuoteV5Body::Tdx15(body) => {
-                    parse_claim!(quote_body, "tcb_svn", body.tcb_svn);
-                    parse_claim!(quote_body, "mr_seam", body.mr_seam);
-                    parse_claim!(quote_body, "mrsigner_seam", body.mrsigner_seam);
-                    parse_claim!(quote_body, "seam_attributes", body.seam_attributes);
-                    parse_claim!(quote_body, "td_attributes", body.td_attributes);
-                    parse_claim!(quote_body, "xfam", body.xfam);
-                    parse_claim!(quote_body, "mr_td", body.mr_td);
-                    parse_claim!(quote_body, "mr_config_id", body.mr_config_id);
-                    parse_claim!(quote_body, "mr_owner", body.mr_owner);
-                    parse_claim!(quote_body, "mr_owner_config", body.mr_owner_config);
-                    parse_claim!(quote_body, "rtmr_0", body.rtmr_0);
-                    parse_claim!(quote_body, "rtmr_1", body.rtmr_1);
-                    parse_claim!(quote_body, "rtmr_2", body.rtmr_2);
-                    parse_claim!(quote_body, "rtmr_3", body.rtmr_3);
-                    parse_claim!(quote_body, "report_data", body.report_data);
+                    tdx15_body_claims(&mut quote_body, body);
 
-                    parse_claim!(quote_body, "tee_tcb_svn2", body.tee_tcb_svn2);
-                    parse_claim!(quote_body, "mr_servicetd", body.mr_servicetd);
+                    parse_claim!(quote_map, "header", quote_header);
+                    parse_claim!(quote_map, "body", quote_body);
+                }
+                QuoteV5Body::Tdx15Ex(body) => {
+                    tdx15_body_claims(&mut quote_body, &body.v15);
 
                     parse_claim!(quote_map, "header", quote_header);
                     parse_claim!(quote_map, "body", quote_body);
@@ -303,7 +316,7 @@ mod tests {
     use serde_json::Value;
 
     use crate::intel_dcap::pck::parse_platform_info;
-    use crate::intel_dcap::quote::parse_quote;
+    use crate::intel_dcap::quote::{parse_quote, tdx15_ex_test_quote};
     use crate::tdx::claims::PlatformConfigInfoError;
 
     use super::{TdShimPlatformConfigInfo, generate_parsed_claim};
@@ -329,6 +342,25 @@ mod tests {
             serde_json::from_str(&expected_json_str).expect("parsing expected json failed");
 
         assert_json_eq!(expected, claims);
+    }
+
+    /// A TD Report 1.5 EX quote has the TD Report 1.5 quote's body claims,
+    /// and type `0400`.
+    #[test]
+    fn parse_tdx_claims_tdx15_ex() {
+        let claims_of = |quote_bin: &[u8]| {
+            let quote = parse_quote(quote_bin).expect("parse quote");
+            let platform_info =
+                parse_platform_info(quote.cert_data().qe_certification_data.certificates)
+                    .expect("parse platform info");
+            generate_parsed_claim(&quote, None, &platform_info).expect("parse claim failed")
+        };
+        let tdx15 = claims_of(&std::fs::read("./test_data/tdx_quote_5.dat").unwrap());
+        let tdx15_ex = claims_of(&tdx15_ex_test_quote());
+
+        assert_eq!(tdx15["quote"]["type"], "0300");
+        assert_eq!(tdx15_ex["quote"]["type"], "0400");
+        assert_eq!(tdx15_ex["quote"]["body"], tdx15["quote"]["body"]);
     }
 
     #[rstest]
